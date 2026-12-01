@@ -175,10 +175,9 @@
     {
       "identity" : "mpvui",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/LePips/MPVUI",
+      "location" : "https://github.com/Miista/MPVUI",
       "state" : {
-        "revision" : "07a68c789fc33c33f1a1d8e8d090467594b7e859",
-        "version" : "0.11.0"
+        "revision" : "5e03f9d109be548bbb11f00fe577bdc5b7a6453b"
       }
     },
     {

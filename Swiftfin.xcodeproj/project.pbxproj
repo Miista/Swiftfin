@@ -1641,10 +1641,10 @@
 		};
 		E19005010000000000000005 /* XCRemoteSwiftPackageReference "MPVUI" */ = {
 			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/LePips/MPVUI";
+			repositoryURL = "https://github.com/Miista/MPVUI";
 			requirement = {
-				kind = upToNextMajorVersion;
-				minimumVersion = 0.11.0;
+				kind = revision;
+				revision = 5e03f9d109be548bbb11f00fe577bdc5b7a6453b;
 			};
 		};
 		E19010180000000000000003 /* XCRemoteSwiftPackageReference "google-cast-ios-sdk" */ = {
